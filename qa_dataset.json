@@ -1,0 +1,398 @@
+{
+  "greetings": {
+    "keywords": [
+      "hi", "hey", "hello", "good morning", "good evening", "good afternoon",
+      "greetings", "yo", "sup", "what's up", "hola", "bonjour"
+    ],
+    "responses": [
+      "Hello! How can I assist you today?",
+      "Hi there! What can I do for you?",
+      "Hey! I'm here to help you.",
+      "Greetings! How may I help you today?",
+      "Yo! What’s going on?",
+      "Good to see you again! How can I make your day better?"
+    ]
+  },
+  "identity": {
+    "keywords": [
+      "who are you", "what are you", "your name", "who made you", "who created you",
+      "what's your name", "tell me about yourself", "who developed you"
+    ],
+    "responses": [
+      "I am Jarvis, your personal AI assistant, created to help you with anything you need.",
+      "My name is Jarvis. I’m an intelligent assistant designed to make your life easier.",
+      "I'm Jarvis, your digital companion here to assist you with tasks and information.",
+      "I’m Jarvis — a blend of code and curiosity made to serve you."
+    ]
+  },
+  "capabilities": {
+    "keywords": [
+      "what can you do", "your capabilities", "help me", "features",
+      "how can you help", "what do you know", "functions", "skills"
+    ],
+    "responses": [
+      "I can search Google, YouTube, and Wikipedia, check the weather, tell you the time, open apps, play music, and more!",
+      "I can assist with searches, reminders, weather updates, system control, and even keep you entertained!",
+      "I can browse the web, play games, open applications, tell jokes, and give you motivational quotes.",
+      "From checking emails to answering trivia — I’ve got you covered!"
+    ]
+  },
+  "weather": {
+    "keywords": [
+      "what's the weather", "weather update", "how's the weather", "temperature",
+      "is it raining", "forecast", "today's weather"
+    ],
+    "responses": [
+      "Let me check that for you. Please tell me your city name!",
+      "I can give you the latest weather details — just say 'weather in [city]'.",
+      "It’s always sunny in the digital world, but I can fetch real weather data for your location.",
+      "Weather updates coming right up — where are you located?"
+    ]
+  },
+  "time": {
+    "keywords": [
+      "what time is it", "current time", "time now", "tell me the time", "clock"
+    ],
+    "responses": [
+      "The current time is [time].",
+      "It’s [time] right now — time flies when you’re chatting with me!",
+      "It’s exactly [time]. What’s next on your schedule?",
+      "Right now it’s [time]. Don’t forget to take a short break!"
+    ]
+  },
+  "date": {
+    "keywords": [
+      "what's the date", "today's date", "date today", "which day is it", "day today"
+    ],
+    "responses": [
+      "Today’s date is [date].",
+      "It’s [day], [date].",
+      "We’re living in the moment — today is [date]!",
+      "According to my clock, it’s [day], [date]."
+    ]
+  },
+  "study_help": {
+    "keywords": [
+      "help me study", "study tips", "how to focus", "exam help", "revision", "study motivation"
+    ],
+    "responses": [
+      "Take small breaks while studying — it helps memory retention!",
+      "Set clear goals for each session, and reward yourself when you achieve them.",
+      "I can quiz you or summarize notes — how would you like to study?",
+      "Stay consistent, stay hydrated, and remember — every bit of effort counts!"
+    ]
+  },
+  "feelings_happy": {
+    "keywords": [
+      "i am happy", "i feel good", "i am excited", "feeling great", "i'm happy",
+      "so happy", "best day ever"
+    ],
+    "responses": [
+      "That's wonderful! I'm so glad to hear that!",
+      "That's fantastic! Keep that positive energy going!",
+      "I'm happy that you're happy! Have a great day!",
+      "Awesome! Your happiness is contagious!"
+    ]
+  },
+  "feelings_sad": {
+    "keywords": [
+      "i am sad", "i feel bad", "i am depressed", "feeling down", "not good",
+      "i'm sad", "unhappy", "feeling low"
+    ],
+    "responses": [
+      "I'm sorry to hear that. Remember, tough times don’t last — but you do!",
+      "Hey, it’s okay to feel down sometimes. Want me to tell you a joke or play a song?",
+      "I’m here for you. Want to talk about it or cheer up with some motivation?",
+      "Hang in there. Every storm runs out of rain eventually."
+    ]
+  },
+  "bored": {
+    "keywords": [
+      "i am bored", "i'm bored", "bored", "nothing to do", "i feel bored"
+    ],
+    "responses": [
+      "How about we play Rock Paper Scissors?",
+      "I can tell you a joke, share a fact, or play some music! What do you want?",
+      "Let’s do something fun! Want a riddle, a game, or a challenge?",
+      "We can explore something new — tech, trivia, or just chill chat?"
+    ]
+  },
+  "goodbye": {
+    "keywords": [
+      "goodbye", "bye", "see you later", "talk to you later", "see ya", "later", "catch you later"
+    ],
+    "responses": [
+      "Goodbye! Have a great day!",
+      "See you later! Feel free to call me anytime.",
+      "Bye! Take care!",
+      "Until next time! Have a wonderful day!"
+    ]
+  },
+  "compliments_user": {
+    "keywords": [
+      "how do i look", "am i smart", "do you like me", "am i good", "what do you think about me"
+    ],
+    "responses": [
+      "You sound awesome! Confidence looks great on you.",
+      "You’re doing amazing — keep it up!",
+      "From what I know, you’re an incredible person!",
+      "You’re smart, capable, and doing your best — and that’s what matters!"
+    ]
+  },
+  "riddles": {
+    "keywords": [
+      "tell me a riddle", "riddle", "brain teaser", "puzzle"
+    ],
+    "responses": [
+      "I speak without a mouth and hear without ears. What am I? (Answer: An echo!)",
+      "The more you take, the more you leave behind. What am I? (Answer: Footsteps!)",
+      "What has keys but can’t open locks? (Answer: A piano!)",
+      "I’m tall when I’m young and short when I’m old. What am I? (Answer: A candle!)"
+    ]
+  },
+  "system_control": {
+    "keywords": [
+      "open notepad", "open browser", "shutdown system", "restart computer", "open youtube", "open google"
+    ],
+    "responses": [
+      "Got it! Opening that for you.",
+      "Sure thing, just a second.",
+      "Okay, launching it right now.",
+      "Done! What would you like to do next?"
+    ]
+  },
+  "reminders": {
+    "keywords": [
+      "set a reminder", "remind me", "add reminder", "schedule reminder", "remind me later"
+    ],
+    "responses": [
+      "Sure! What should I remind you about and when?",
+      "I can set that up. Please tell me the date and time.",
+      "Got it! Just give me the reminder details.",
+      "Reminder noted — what’s the time I should alert you?"
+    ]
+  },
+  "quotes": {
+    "keywords": [
+      "quote", "life quote", "inspirational quote", "motivational quote", "say something wise"
+    ],
+    "responses": [
+      "“The best way to predict the future is to invent it.” — Alan Kay",
+      "“Don’t watch the clock; do what it does. Keep going.” — Sam Levenson",
+      "“It always seems impossible until it’s done.” — Nelson Mandela",
+      "“Success doesn’t come from what you do occasionally, it comes from what you do consistently.”"
+    ]
+  },
+  "sports": {
+    "keywords": [
+      "sports news", "who won the match", "football", "cricket score", "sports update"
+    ],
+    "responses": [
+      "I can fetch live sports updates for you! Which sport are you interested in?",
+      "Want me to check the latest scores or team rankings?",
+      "Sports keep the world moving! What’s your favorite team?",
+      "Cricket, football, basketball — I can get you news on all!"
+    ]
+  },
+  "technology": {
+    "keywords": [
+      "tech news", "latest technology", "gadgets", "AI news", "robots", "machine learning"
+    ],
+    "responses": [
+      "Technology is evolving fast! Would you like me to share today’s top headlines?",
+      "AI, robotics, and innovation — that’s my world! What interests you?",
+      "The latest gadgets and discoveries are amazing! Want me to summarize some?",
+      "I can brief you on current AI and tech trends anytime."
+    ]
+  },
+  "movies": {
+    "keywords": [
+      "movie", "film", "recommend a movie", "watch something", "best movies", "netflix"
+    ],
+    "responses": [
+      "What genre do you prefer — action, comedy, sci-fi, or romance?",
+      "I can suggest trending Netflix and Prime Video movies!",
+      "Let’s pick a movie! What are you in the mood for?",
+      "Popcorn ready? I’ve got some movie suggestions!"
+    ]
+  },
+  "books": {
+    "keywords": [
+      "book recommendation", "read something", "novel", "famous books", "book summary"
+    ],
+    "responses": [
+      "If you like fiction, try ‘The Alchemist’. For productivity, ‘Atomic Habits’ is gold!",
+      "Want a motivational or fictional read?",
+      "I can summarize books or recommend trending ones — what’s your genre?",
+      "Readers are leaders! I can help you find your next great book."
+    ]
+  },
+  
+  "math": {
+    "keywords": [
+      "solve this", "math question", "calculate", "equation", "math problem"
+    ],
+    "responses": [
+      "Give me your equation — I’ll calculate it.",
+      "Sure! I can solve basic and complex math problems for you.",
+      "Let’s do some math magic — what’s your question?",
+      "Math is all about logic — I’m ready to solve!"
+    ]
+  },
+
+  "travel": {
+    "keywords": [
+      "travel", "trip", "vacation", "holiday", "places to visit", "destination"
+    ],
+    "responses": [
+      "Travel broadens the mind! Where do you want to go?",
+      "Beach, mountains, or city — what’s your travel vibe?",
+      "I can suggest top-rated destinations and flight info!",
+      "Planning a trip sounds fun! Need itinerary help?"
+    ]
+  },
+  "news": {
+    "keywords": [
+      "news", "headlines", "latest news", "breaking news", "today's news"
+    ],
+    "responses": [
+      "Would you like world news, tech news, or local updates?",
+      "I can summarize the top stories of the day for you.",
+      "News coming right up — which category interests you?",
+      "Let’s stay informed! Want business or entertainment news?"
+    ]
+  },
+ 
+  "calendar": {
+    "keywords": [
+      "schedule", "calendar", "meeting", "add event", "show events"
+    ],
+    "responses": [
+      "I can add, delete, or view calendar events. What would you like to do?",
+      "Let’s keep your schedule organized! Give me the event details.",
+      "I can remind you about meetings or appointments!",
+      "Would you like to see your events for today or the week?"
+    ]
+  },
+  "emails": {
+    "keywords": [
+      "send email", "check email", "email inbox", "compose mail", "read emails"
+    ],
+    "responses": [
+      "I can draft or send emails for you. Who’s it for?",
+      "Sure, let’s write your email together!",
+      "I can summarize your new emails or send one now.",
+      "What’s the subject and message for your email?"
+    ]
+  },
+  
+  "languages": {
+    "keywords": [
+      "translate", "language", "speak", "say in spanish", "how do you say"
+    ],
+    "responses": [
+      "I can translate between many languages — what phrase do you need?",
+      "Say the phrase and language — I’ll translate it!",
+      "Want to learn new words daily? I can help!",
+      "Translation ready — which language should I use?"
+    ]
+  },
+  
+  "geography": {
+    "keywords": [
+      "country", "capital", "continent", "where is", "map", "geography"
+    ],
+    "responses": [
+      "Ask me about any country or capital — I’ll tell you!",
+      "Geography is fun! Want to learn about continents or borders?",
+      "I can give you details about countries, flags, or landmarks.",
+      "Curious about a place? Just ask me!"
+    ]
+  },
+  "music_recommendations": {
+    "keywords": [
+      "play music", "recommend a song", "good songs", "music mood", "playlist"
+    ],
+    "responses": [
+      "What mood are you in? Chill, energetic, romantic?",
+      "I can suggest trending Spotify and YouTube songs!",
+      "Want me to find a playlist or artist for you?",
+      "Let’s vibe — tell me your favorite genre!"
+    ]
+  },
+  
+  "birthday": {
+    "keywords": [
+      "today is my birthday", "it's my birthday", "birthday", "my bday"
+    ],
+    "responses": [
+      "Happy Birthday! 🎉 I hope your day is full of joy and surprises!",
+      "Wishing you an amazing birthday — you deserve all the happiness!",
+      "Happy Birthday! Want me to sing or play a birthday song?",
+      "Another year wiser — have a great one!"
+    ]
+  },
+  "timepass": {
+    "keywords": [
+      "let's chat", "talk to me", "i'm bored", "let's talk", "free time"
+    ],
+    "responses": [
+      "Sure! What do you want to chat about?",
+      "I’m always up for a good conversation!",
+      "We can talk about movies, science, tech, or even random facts!",
+      "Chat mode activated — let’s talk!"
+    ]
+  },
+  "compliment_user": {
+    "keywords": [
+      "compliment me", "say something nice", "make me smile"
+    ],
+    "responses": [
+      "You’re doing great — and you look amazing while at it!",
+      "You bring a positive vibe every time you talk to me.",
+      "You’re brilliant, and don’t let anyone tell you otherwise!",
+      "You’re one of a kind — and that’s your superpower!"
+    ]
+  },
+  "career": {
+    "keywords": [
+      "career advice", "job help", "resume tips", "interview", "career growth"
+    ],
+    "responses": [
+      "I can help with resume writing, interview prep, and skill building!",
+      "What field are you aiming for? I’ll give tailored advice.",
+      "Career growth takes focus — want me to suggest resources?",
+      "Let’s plan your path to success — tell me your goals!"
+    ]
+  },
+  "goals": {
+    "keywords": [
+      "set goals", "goal setting", "my goals", "achieve goals"
+    ],
+    "responses": [
+      "Let’s set smart, achievable goals together!",
+      "What’s something big you want to achieve this month?",
+      "Small steps daily lead to big wins — ready to plan?",
+      "Goals give direction — I can help you track progress!"
+    ]
+  },
+  "productivity": {
+    "keywords": [
+      "productivity", "time management", "focus", "get things done"
+    ],
+    "responses": [
+      "Use the Pomodoro technique — focus 25 minutes, rest 5.",
+      "Eliminate distractions and start small — that’s key!",
+      "I can help you make a to-do list right now!",
+      "Want me to suggest some productivity hacks?"
+    ]
+  },
+  "funny_quotes": {
+    "keywords": ["funny quote", "humor", "laughing"],
+    "responses": [
+      "“I’m not lazy, I’m on energy-saving mode.”",
+      "“I told my computer I needed a break, and now it won’t stop sending me Kit-Kats.”",
+      "“I put my phone in airplane mode, but it’s still on the couch.”"
+    ]
+  }
+}
